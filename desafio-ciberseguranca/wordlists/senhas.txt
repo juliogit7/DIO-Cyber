@@ -1,0 +1,7 @@
+123456
+admin
+password
+msfadmin
+12345678
+qwerty
+teste123

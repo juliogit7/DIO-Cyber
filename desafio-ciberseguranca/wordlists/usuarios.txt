@@ -1,0 +1,6 @@
+admin
+user
+msfadmin
+postgres
+service
+teste
